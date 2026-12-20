@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ZANDI 3기 정기공연 '초록' | 2차 사전예매</title>
+  <meta name="description" content="2027. 1. 6.(수) 18:00 홍대 우주정거장. 물리학과 밴드 동아리 ZANDI의 두 번째 정기공연 '초록' 2차 사전예매 페이지입니다. 티켓과 굿즈 금액을 자동으로 계산해 드립니다.">
+  <meta name="theme-color" content="#14382a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZANDI 3기 정기공연 '초록' | 2차 사전예매">
+  <meta property="og:description" content="2027. 1. 6.(수) 18:00 홍대 우주정거장. ZANDI의 두 번째 정기공연 '초록' 2차 사전예매. 티켓·굿즈 금액 자동 계산.">
+  <meta property="og:url" content="https://blealeaho.github.io/zandiTicket/">
+  <meta property="og:image" content="https://blealeaho.github.io/zandiTicket/assets/poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#reserveForm">예매 폼으로 바로가기</a>
+
+  <main class="page">
+    <header class="hero">
+      <div class="hero__banner">
+        <picture>
+          <source srcset="assets/poster.webp" type="image/webp">
+          <img src="assets/poster.jpg" width="1600" height="400" alt="ZANDI 3기 정기공연 초록 포스터 배너" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow"><span class="status-dot" aria-hidden="true"></span><span id="saleStatus">2차 사전예매 진행 중</span></p>
+        <h1 class="hero__title">ZANDI 3기 정기공연 <span class="hero__title-accent">‘초록’</span></h1>
+        <p class="hero__lead">초록(抄錄, Abstract) — 글의 주요 내용을 간추려 기록한 것.<br>2026년을 마무리하며, 저희가 함께한 한 학기의 초록을 전하고자 합니다.</p>
+      </div>
+    </header>
+
+    <section class="card info-card" aria-labelledby="infoTitle">
+      <h2 class="section-title" id="infoTitle">공연 안내</h2>
+      <p class="info-card__intro">모든 이야기에 초록이 존재한다면, 우리의 삶은 어떤 문장으로 요약될 수 있을까요. 물리학과 밴드 동아리 ZANDI의 두 번째 정기공연 ‘초록’에 여러분을 초대합니다.</p>
+      <dl class="info-grid">
+        <div class="info-grid__row">
+          <dt>일시</dt>
+          <dd>2027. 1. 6.(수) 18:00 ~ 20:00</dd>
+        </div>
+        <div class="info-grid__row">
+          <dt>장소</dt>
+          <dd>홍대 우주정거장 <span class="info-grid__sub">서울 마포구 서교동 328-13, B01</span></dd>
+        </div>
+        <div class="info-grid__row">
+          <dt>사전예매</dt>
+          <dd>2차 2026. 12. 21.(월) 00:00 ~ 2027. 1. 5.(화) 23:59 <span class="tag-done">1차 종료</span></dd>
+        </div>
+        <div class="info-grid__row">
+          <dt>현장예매</dt>
+          <dd>1. 6.(수) 17:30부터 공연장 티켓부스에서 판매</dd>
+        </div>
+      </dl>
+      <p class="info-card__note">* 굿즈 종류에 따라 현장 구매가 불가할 수 있습니다.</p>
+      <p class="info-card__contact"><span>문의</span> <a href="https://open.kakao.com/o/sQKWsGfi" target="_blank" rel="noopener">카카오톡 오픈채팅방</a></p>
+    </section>
+
+    <section class="card closed-card" id="closedCard" aria-labelledby="closedTitle" hidden>
+      <p class="closed-card__eyebrow">ZANDI 3기 정기공연 ‘초록’</p>
+      <h2 id="closedTitle">2차 사전예매가 마감되었습니다</h2>
+      <p id="closedMessage"></p>
+      <a class="btn btn--ghost" href="https://open.kakao.com/o/sQKWsGfi" target="_blank" rel="noopener">오픈채팅으로 문의하기</a>
+    </section>
+
+    <form class="form" id="reserveForm" novalidate>
+      <!-- 01 안내사항 -->
+      <section class="card step" aria-labelledby="stepNotice">
+        <div class="step__head">
+          <span class="step__num" aria-hidden="true">01</span>
+          <h2 id="stepNotice">안내사항</h2>
+        </div>
+        <ol class="notice-list">
+          <li>공연 당일, 티켓 부스에서 본인 확인 후 사전 구매한 굿즈를 수령하실 수 있습니다.</li>
+          <li>설문지에 작성하신 모든 개인정보는 공연 이후 모두 폐기될 예정입니다.</li>
+          <li>기타 문의사항은 오픈채팅방으로 부탁드립니다.</li>
+        </ol>
+        <label class="check" for="agree">
+          <input type="checkbox" id="agree" name="agree" required>
+          <span class="check__box" aria-hidden="true"></span>
+          <span class="check__label">확인했습니다. <em aria-hidden="true">*</em></span>
+        </label>
+        <p class="error" id="err-agree" role="alert" hidden></p>
+      </section>
+
+      <!-- 02 예매자 정보 -->
+      <section class="card step" aria-labelledby="stepUser">
+        <div class="step__head">
+          <span class="step__num" aria-hidden="true">02</span>
+          <h2 id="stepUser">예매자 정보</h2>
+        </div>
+        <div class="field">
+          <label class="field__label" for="name">성함 <em aria-hidden="true">*</em></label>
+          <input class="input" id="name" name="name" type="text" autocomplete="name" maxlength="30" placeholder="성함을 작성해주세요." required aria-describedby="err-name">
+          <p class="error" id="err-name" role="alert" hidden></p>
+        </div>
+        <div class="field">
+          <label class="field__label" for="phone">연락처 <em aria-hidden="true">*</em></label>
+          <input class="input" id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="010-2027-0106" required aria-describedby="err-phone">
+          <p class="error" id="err-phone" role="alert" hidden></p>
+        </div>
+      </section>
+
+      <!-- 03 티켓 매수 -->
+      <section class="card step" aria-labelledby="stepTicket">
+        <div class="step__head">
+          <span class="step__num" aria-hidden="true">03</span>
+          <h2 id="stepTicket">티켓 선택</h2>
+        </div>
+        <p class="step__desc">3매 이상은 <strong>기타</strong>를 선택해 숫자만 입력해 주세요.<br><span class="step__sub">온라인 사전예매 1매당 5,000원 · 현장예매 6,000원</span></p>
+
+        <fieldset class="options" id="ticketGroup">
+          <legend class="sr-only">티켓 매수 선택 (필수)</legend>
+          <label class="option">
+            <input type="radio" name="ticket" value="1매">
+            <span class="option__ui">
+              <span class="option__text"><span class="option__title">1매</span></span>
+              <span class="option__price">5,000원</span>
+            </span>
+          </label>
+          <label class="option">
+            <input type="radio" name="ticket" value="2매">
+            <span class="option__ui">
+              <span class="option__text"><span class="option__title">2매</span></span>
+              <span class="option__price">10,000원</span>
+            </span>
+          </label>
+          <label class="option">
+            <input type="radio" name="ticket" value="잔디 부원">
+            <span class="option__ui">
+              <span class="option__text">
+                <span class="option__title">잔디 부원</span>
+                <span class="option__sub">티켓 0원 · 굿즈만 구매</span>
+              </span>
+              <span class="option__price option__price--lime">0원</span>
+            </span>
+          </label>
+          <label class="option">
+            <input type="radio" name="ticket" value="기타">
+            <span class="option__ui">
+              <span class="option__text">
+                <span class="option__title">기타</span>
+                <span class="option__sub">3매 이상 직접 입력</span>
+              </span>
+              <span class="option__price">5,000원/매</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="inline-qty" id="ticketCustomWrap" hidden>
+          <label class="field__label" for="ticketCustom">기타 매수</label>
+          <div class="qty-input">
+            <input class="input" id="ticketCustom" name="ticketCustom" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="3" autocomplete="off" aria-describedby="ticketCustomHint err-ticket">
+            <span class="qty-input__unit">매</span>
+          </div>
+          <p class="hint" id="ticketCustomHint">3매 이상 숫자만 입력해 주세요. (1매당 5,000원)</p>
+        </div>
+        <p class="error" id="err-ticket" role="alert" hidden></p>
+      </section>
+
+      <!-- 04 굿즈 -->
+      <section class="card step" aria-labelledby="stepGoods">
+        <div class="step__head">
+          <span class="step__num" aria-hidden="true">04</span>
+          <h2 id="stepGoods">굿즈 구매</h2>
+        </div>
+
+        <fieldset class="options" id="goodsGroup">
+          <legend class="sr-only">굿즈 구매 여부 (필수)</legend>
+          <label class="option">
+            <input type="radio" name="goods" value="구매">
+            <span class="option__ui">
+              <span class="option__text">
+                <span class="option__title">구매</span>
+                <span class="option__sub">판스티커 · 조각스티커 할인 구매</span>
+              </span>
+            </span>
+          </label>
+          <label class="option">
+            <input type="radio" name="goods" value="구매하지 않음">
+            <span class="option__ui">
+              <span class="option__text"><span class="option__title">구매하지 않음</span></span>
+            </span>
+          </label>
+        </fieldset>
+        <p class="error" id="err-goods" role="alert" hidden></p>
+
+        <div class="goods-panel" id="goodsPanel" hidden>
+          <p class="goods-panel__desc">사전 구매 시 현장 판매가보다 할인된 가격으로 구매하실 수 있습니다. 2개 이상 구매하는 경우 <strong>기타</strong>에 숫자만 입력해 주세요.<br><span class="step__sub">* 피크 키링과 뱃지는 1차 사전예매 한정 상품입니다.</span></p>
+
+          <div class="goods-item">
+            <div class="goods-item__head">
+              <span class="goods-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14.5 3.5V8H19"/><path d="m11.3 11.2 1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z"/></svg>
+              </span>
+              <div class="goods-item__title">
+                <h3>1. 판스티커</h3>
+                <p>장당 1,500원</p>
+              </div>
+            </div>
+            <fieldset class="options options--compact" id="fanGroup">
+              <legend class="sr-only">판스티커 수량</legend>
+              <label class="option option--sm">
+                <input type="radio" name="fan" value="구매하지 않음" checked>
+                <span class="option__ui"><span class="option__title">구매하지 않음</span></span>
+              </label>
+              <label class="option option--sm">
+                <input type="radio" name="fan" value="1장">
+                <span class="option__ui"><span class="option__title">1장</span><span class="option__price">1,500원</span></span>
+              </label>
+              <label class="option option--sm">
+                <input type="radio" name="fan" value="2장">
+                <span class="option__ui"><span class="option__title">2장</span><span class="option__price">3,000원</span></span>
+              </label>
+              <label class="option option--sm">
+                <input type="radio" name="fan" value="기타">
+                <span class="option__ui"><span class="option__title">기타</span><span class="option__price">직접 입력</span></span>
+              </label>
+            </fieldset>
+            <div class="inline-qty inline-qty--sm" id="fanCustomWrap" hidden>
+              <label class="field__label" for="fanCustom">판스티커 수량</label>
+              <div class="qty-input">
+                <input class="input" id="fanCustom" name="fanCustom" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="3" autocomplete="off" aria-describedby="err-fan">
+                <span class="qty-input__unit">장</span>
+              </div>
+            </div>
+            <p class="error" id="err-fan" role="alert" hidden></p>
+          </div>
+
+          <div class="goods-item">
+            <div class="goods-item__head">
+              <span class="goods-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3.4"/><path d="M16.2 4.8c2 2.2 2.7 4.5 1.2 6.6-2.4-.5-3.8-2.5-1.2-6.6z"/><path d="m7 14.5 2.6 2.6M14.5 14.5h5.5v5.5h-5.5z"/></svg>
+              </span>
+              <div class="goods-item__title">
+                <h3>2. 조각스티커</h3>
+                <p>5종 세트 · 세트 당 1,800원</p>
+              </div>
+            </div>
+            <fieldset class="options options--compact" id="pieceGroup">
+              <legend class="sr-only">조각스티커 수량</legend>
+              <label class="option option--sm">
+                <input type="radio" name="piece" value="구매하지 않음" checked>
+                <span class="option__ui"><span class="option__title">구매하지 않음</span></span>
+              </label>
+              <label class="option option--sm">
+                <input type="radio" name="piece" value="1세트">
+                <span class="option__ui"><span class="option__title">1세트</span><span class="option__price">1,800원</span></span>
+              </label>
+              <label class="option option--sm">
+                <input type="radio" name="piece" value="2세트">
+                <span class="option__ui"><span class="option__title">2세트</span><span class="option__price">3,600원</span></span>
+              </label>
+              <label class="option option--sm">
+                <input type="radio" name="piece" value="기타">
+                <span class="option__ui"><span class="option__title">기타</span><span class="option__price">직접 입력</span></span>
+              </label>
+            </fieldset>
+            <div class="inline-qty inline-qty--sm" id="pieceCustomWrap" hidden>
+              <label class="field__label" for="pieceCustom">조각스티커 수량</label>
+              <div class="qty-input">
+                <input class="input" id="pieceCustom" name="pieceCustom" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="3" autocomplete="off" aria-describedby="err-piece">
+                <span class="qty-input__unit">세트</span>
+              </div>
+            </div>
+            <p class="error" id="err-piece" role="alert" hidden></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 입금 안내 -->
+      <section class="card step" aria-labelledby="stepPay">
+        <div class="step__head">
+          <span class="step__num" aria-hidden="true">05</span>
+          <h2 id="stepPay">입금 안내</h2>
+        </div>
+
+        <div class="summary" aria-labelledby="summaryTitle">
+          <h3 class="sr-only" id="summaryTitle">금액 요약</h3>
+          <div class="summary__rows">
+            <div class="summary__row">
+              <span class="summary__label">티켓 <small id="sumTicketLabel">선택 전</small></span>
+              <strong id="sumTicket">0원</strong>
+            </div>
+            <div class="summary__row" id="sumFanRow" hidden>
+              <span class="summary__label" id="sumFanLabel">판스티커</span>
+              <strong id="sumFan">0원</strong>
+            </div>
+            <div class="summary__row" id="sumPieceRow" hidden>
+              <span class="summary__label" id="sumPieceLabel">조각스티커</span>
+              <strong id="sumPiece">0원</strong>
+            </div>
+          </div>
+          <div class="summary__total">
+            <span>최종 입금 금액</span>
+            <strong id="totalAmount" aria-live="polite">0원</strong>
+          </div>
+        </div>
+
+        <div class="pay-details" id="payDetails">
+          <div class="pay-row">
+            <div class="pay-row__info">
+              <span class="pay-label">입금 계좌</span>
+              <strong class="pay-account">신한 562-181-02386207</strong>
+              <span class="pay-holder">유채린 모임통장</span>
+            </div>
+            <button type="button" class="copy-btn" data-copy="562-181-02386207" aria-label="계좌번호 복사">복사</button>
+          </div>
+          <div class="pay-row">
+            <div class="pay-row__info">
+              <span class="pay-label">입금자명</span>
+              <strong class="pay-name is-placeholder" id="depositorName">이름+전화번호 마지막 4자리</strong>
+              <span class="pay-holder">예: 김잔디0106</span>
+            </div>
+            <button type="button" class="copy-btn" id="copyDepositor" data-copy-target="depositorName" aria-label="입금자명 복사" disabled>복사</button>
+          </div>
+        </div>
+
+        <p class="pay-zero" id="payZero" hidden>입금하실 금액이 없습니다. 아래 <strong>예매 제출하기</strong>를 눌러 주세요.</p>
+
+        <div id="paidWrap">
+          <label class="check check--pay" for="paid">
+            <input type="checkbox" id="paid" name="paid">
+            <span class="check__box" aria-hidden="true"></span>
+            <span class="check__label">위 금액을 입금했습니다. <em aria-hidden="true">*</em></span>
+          </label>
+          <p class="error" id="err-paid" role="alert" hidden></p>
+        </div>
+
+        <p class="pay-caution">* 반드시 <strong>선입금 후</strong> 제출해 주세요. 입금자명이 다르면 확인이 지연될 수 있습니다.</p>
+      </section>
+
+      <div class="submit-area">
+        <p class="error submit-error" id="err-submit" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary" id="submitBtn">
+          <span id="submitLabel">예매 제출하기</span>
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="privacy-note">제출하신 개인정보는 공연 이후 모두 폐기됩니다.</p>
+      </div>
+    </form>
+
+    <section class="card success" id="successView" hidden tabindex="-1" aria-labelledby="successTitle">
+      <div class="success__badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+      </div>
+      <p class="success__eyebrow">예매 접수 완료</p>
+      <h2 id="successTitle">예매가 접수되었습니다</h2>
+      <p class="success__lead">아래 내용을 확인해 주세요.<br>입금이 확인되면 예매가 확정됩니다.</p>
+      <dl class="success__list" id="successSummary"></dl>
+      <p class="success__notice" id="successNotice"></p>
+      <button type="button" class="btn btn--ghost" id="resetBtn">새로 작성하기</button>
+    </section>
+
+    <footer class="footer">
+      <p class="footer__brand">🌱 ZANDI 🌱</p>
+      <p class="footer__links">
+        <a href="https://www.youtube.com/@bandzandi" target="_blank" rel="noopener">YouTube @bandzandi</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.instagram.com/bandzandi" target="_blank" rel="noopener">Instagram @bandzandi</a>
+      </p>
+      <p class="footer__links">
+        <a href="https://open.kakao.com/o/sQKWsGfi" target="_blank" rel="noopener">문의 · 카카오톡 오픈채팅방</a>
+      </p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">이 페이지는 JavaScript가 필요합니다. 브라우저에서 JavaScript를 허용해 주세요.</div>
+  </noscript>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
