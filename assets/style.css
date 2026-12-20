@@ -311,6 +311,18 @@ body[data-sale="closed"] .status-dot {
   text-underline-offset: 3px;
 }
 
+.text-link {
+  color: var(--green-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.text-link:hover {
+  color: var(--green-600);
+}
+
 /* Closed / before sale ---------------------------------------------------- */
 
 .closed-card {
@@ -1169,6 +1181,27 @@ body[data-sale="closed"] .status-dot {
   font-size: 24px;
   font-weight: 800;
   letter-spacing: -0.02em;
+}
+
+.success__title-main {
+  display: block;
+  font-size: clamp(19px, 4.8vw, 24px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.38;
+  text-wrap: balance;
+  word-break: keep-all;
+}
+
+.success__title-sub {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.6;
+  word-break: keep-all;
 }
 
 .success__lead {

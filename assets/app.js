@@ -498,9 +498,10 @@
     });
     els.successSummary.replaceChildren(fragment);
 
-    els.successNotice.textContent = quote.total > 0
-      ? '입금자명이 다르면 확인이 지연될 수 있습니다. 문의는 카카오톡 오픈채팅방으로 부탁드립니다.'
-      : '입금하실 금액이 없어 바로 접수되었습니다. 문의는 카카오톡 오픈채팅방으로 부탁드립니다.';
+    const kakaoLink = '<a class="text-link" href="https://open.kakao.com/o/sQKWsGfi" target="_blank" rel="noopener">오픈채팅방</a>';
+    els.successNotice.innerHTML = quote.total > 0
+      ? `입금자명이 다르면 확인이 지연될 수 있습니다. 문의는 카카오톡 ${kakaoLink}으로 부탁드립니다.`
+      : `입금하실 금액이 없어 바로 접수되었습니다. 문의는 카카오톡 ${kakaoLink}으로 부탁드립니다.`;
 
     els.form.hidden = true;
     els.closedCard.hidden = true;
