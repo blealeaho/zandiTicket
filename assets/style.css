@@ -847,6 +847,22 @@ body[data-sale="closed"] .status-dot {
   font-weight: 500;
 }
 
+.goods-item__media {
+  display: flex;
+  justify-content: center;
+  margin: 0 0 14px;
+}
+
+.goods-item__media img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(20, 37, 28, .1);
+  background: #171021;
+}
+
 /* Summary ----------------------------------------------------------------- */
 
 .summary {
